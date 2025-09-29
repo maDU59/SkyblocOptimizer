@@ -1,25 +1,25 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "skyblock-optimizer",
 	"version": "${version}",
-	"name": "Example mod",
+	"name": "Skyblock Optimizer",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"Me!"
+		"maDU59_"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"license": "MIT",
+	"icon": "assets/skyblock-optimizer/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"fr.madu59.SkyblockOptimizer"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+			"fr.madu59.SkyblockOptimizerClient"
 		]
 	},
 	"mixins": [
