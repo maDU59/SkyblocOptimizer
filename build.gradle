@@ -11,11 +11,31 @@ base {
 }
 
 repositories {
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
+	flatDir {
+		dirs 'libs'
+	}
+	
+	maven {
+    	name = "Terraformers"
+    	url = "https://maven.terraformersmc.com/"
+  	}
+
+	maven {
+		name = 'Maven Central'
+		url = 'https://repo.maven.apache.org/maven2'
+	}
+
+	maven {
+		name = "Hypixel" 
+		url = 'https://repo.hypixel.net/repository/Hypixel/'
+	}
+	maven {
+		url "https://maven.azureaaron.net/releases"
+
+		content {
+			includeGroup "net.azureaaron"
+		}
+	}
 }
 
 loom {
@@ -38,7 +58,8 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
-	
+	modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+	include modImplementation("net.azureaaron:hm-api:${project.hm_api_version}")
 }
 
 processResources {

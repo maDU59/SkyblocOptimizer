@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"fr.madu59.SkyblockOptimizerClient"
+		],
+		"modmenu": [ 
+			"fr.madu59.config.configScreen.ModMenuApiImpl" 
 		]
 	},
 	"mixins": [
@@ -30,10 +33,11 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.17.2",
-		"minecraft": "~1.21.8",
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.5",
 		"java": ">=21",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"hypixel-mod-api": ">=1.0.1"
 	},
 	"suggests": {
 		"another-mod": "*"

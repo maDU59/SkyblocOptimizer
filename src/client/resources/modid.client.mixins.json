@@ -3,7 +3,10 @@
 	"package": "fr.madu59.mixin.client",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ExampleClientMixin"
+		"HidePlayersMixin",
+		"HideParticlesMixin",
+		"PreventIntercationMixin",
+		"GameRendererAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1
